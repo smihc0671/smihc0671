@@ -1,16 +1,103 @@
-## Hi there 👋
+# Hi, I'm Semih Can Kasar 👋
 
-<!--
-**smihc0671/smihc0671** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at **TED University**, interested in developing practical software and engineering solutions across embedded systems, computer vision, web applications, databases and cloud technologies.
 
-Here are some ideas to get you started:
+My project experience ranges from **Qt/C++ applications running on NVIDIA Jetson platforms** to full-stack web systems, relational databases, containerized applications and automated testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### 🚗 Auto Service Appointment System
+
+A real-world automotive service appointment and workshop management platform developed for **Saygılı Ford**.
+
+**Technologies:** React, Vite, JavaScript, Firebase, Firestore, Playwright
+
+- Dynamic appointment scheduling
+- Workshop capacity and lift management
+- Vehicle-model-specific service planning
+- Firebase Authentication
+- Firestore Security Rules
+- Administrative management panel
+- Automated end-to-end testing
+
+🔗 [View Repository](https://github.com/smihc0671/auto-service-appointment-system)
+
+---
+
+### 🌍 Air Quality Monitoring & Alert System
+
+A database-driven web application for global air quality monitoring and AQI analysis.
+
+**Technologies:** C#, ASP.NET MVC, SQL Server, Entity Framework, LINQ
+
+- AQI monitoring and classification
+- Automated air-quality alerts
+- Role-based user and administrator access
+- Administrative CRUD operations
+- Relational database design
+- Database normalization up to 3NF
+- SQL triggers and data-integrity constraints
+
+🔗 [View Repository](https://github.com/smihc0671/air-quality-monitoring-alert-system)
+
+## 🛠️ Technical Areas
+
+### Software Development
+- C++
+- C#
+- JavaScript
+- SQL
+- HTML / CSS
+
+### Embedded & Computer Vision
+- NVIDIA Jetson
+- Embedded Linux
+- Qt
+- OpenCV
+- GStreamer
+- Camera and multi-stream video systems
+
+### Web & Cloud
+- React
+- ASP.NET MVC
+- Vite
+- Firebase
+- REST APIs
+
+### Databases
+- Microsoft SQL Server
+- PostgreSQL
+- Cloud Firestore
+- Entity Framework
+- Relational Database Design
+
+### DevOps & Tools
+- Git
+- GitHub
+- Docker
+- Kubernetes
+- Linux
+- Playwright
+
+## 💻 Project Experience
+
+I have worked on projects involving:
+
+- Multi-camera applications on NVIDIA Jetson platforms
+- Qt-based desktop interfaces
+- Real-time camera streaming and recording
+- Embedded Linux environments
+- Full-stack web applications
+- Database-backed systems
+- Docker and Kubernetes deployments
+- Firebase-based cloud applications
+- Automated UI and end-to-end testing
+
+## 🎓 Education
+
+**TED University**  
+B.Sc. Computer Engineering
+
+## 📍 Location
+
+Ankara, Türkiye
