@@ -2,7 +2,7 @@
 
 Computer Engineering student at **TED University**, interested in developing practical software and engineering solutions across embedded systems, computer vision, web applications, databases and cloud technologies.
 
-My project experience ranges from **Qt/C++ applications running on NVIDIA Jetson platforms** to full-stack web systems, relational databases, containerized applications and automated testing.
+My experience spans **Qt/C++ applications on NVIDIA Jetson platforms**, real-time camera systems, full-stack web development, relational databases, cloud services, containerization and automated testing.
 
 ## 🚀 Featured Projects
 
@@ -49,13 +49,13 @@ A database-driven web application for global air quality monitoring and AQI anal
 - SQL
 - HTML / CSS
 
-### Embedded & Computer Vision
+### Embedded Systems & Computer Vision
 - NVIDIA Jetson
 - Embedded Linux
 - Qt
 - OpenCV
 - GStreamer
-- Camera and multi-stream video systems
+- Multi-camera and real-time video systems
 
 ### Web & Cloud
 - React
@@ -71,7 +71,7 @@ A database-driven web application for global air quality monitoring and AQI anal
 - Entity Framework
 - Relational Database Design
 
-### DevOps & Tools
+### DevOps, Testing & Tools
 - Git
 - GitHub
 - Docker
@@ -98,6 +98,7 @@ I have worked on projects involving:
 **TED University**  
 B.Sc. Computer Engineering
 
-## 📍 Location
+## 📫 Contact
 
-Ankara, Türkiye
+- LinkedIn: [Semih Can Kasar](https://www.linkedin.com/in/semih-can-kasar-1a07722a1/)
+- GitHub: [@smihc0671](https://github.com/smihc0671)
