@@ -63,25 +63,6 @@ A database-driven web application for global air quality monitoring, AQI analysi
 
 🔗 [View Repository](https://github.com/smihc0671/air-quality-monitoring-alert-system)
 
-## 🔬 Current Research & Development
-
-### ShadeBridge — AI-Powered Dental Shade Selection
-
-An ongoing senior engineering project at TED University combining multispectral optical sensing, calibration, color science, and software-based dental shade analysis.
-
-The project focuses on developing an accessible measurement prototype and a supporting software system for objective and repeatable dental shade selection.
-
-**Research areas:**
-
-- Multispectral optical sensing
-- Hardware–software integration
-- Sensor calibration and signal processing
-- CIELAB color space and CIEDE2000
-- AI-assisted measurement quality assessment
-- Experimental validation and repeatability analysis
-
-*Currently under development as a team-based senior engineering project.*
-
 ## 🛠️ Technical Skills
 
 | Area | Technologies & Concepts |
