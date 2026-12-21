@@ -1,65 +1,78 @@
 # Hi, I'm Semih Can Kasar 👋
 
-Computer Engineering student at **TED University** with interests in software engineering, AI agent orchestration, systems programming, embedded systems, computer vision, and full-stack development.
+Computer Engineering student at **TED University**, building software from low-level camera pipelines on embedded Linux to full-stack web applications and AI agent tooling.
 
-I enjoy building practical engineering solutions that combine software architecture, system-level programming, security, and automation. My experience spans Windows-native development, Qt/C++ applications on NVIDIA Jetson platforms, real-time camera systems, web applications, databases, cloud technologies, and automated software testing.
+Most of my work falls into three areas:
 
-I am particularly interested in building reliable, secure, maintainable, and well-tested software systems.
+- **Embedded & real-time vision:** multi-camera capture, shared memory and Qt/C++ applications on NVIDIA Jetson
+- **AI agent tooling:** controlling and supervising AI coding agents, with human approval built in
+- **Full-stack development:** web applications with authentication, solid data models and automated tests
 
 ## 🚀 Featured Projects
 
+| Project | What it is | Built with |
+|---|---|---|
+| 🎥 [MultiCam Studio](https://github.com/smihc0671/multicam-studio) | Four-camera panoramic viewer and recorder | C++17, Qt 5, OpenCV, V4L2 |
+| ⚡ [MultiCameraShm](https://github.com/smihc0671/multi-camera-shm) | Low-latency camera pipeline over shared memory | C/C++, System V IPC, V4L2, Qt 5 |
+| 🤖 Agent Control Center *(private)* | Control platform for AI coding agents on Windows | TypeScript, Fastify, React, SQLite |
+| 🚗 [Auto Service Appointment System](https://github.com/smihc0671/auto-service-appointment-system) | Booking and workshop management for a real business | React, Firebase, Playwright |
+| 🌍 [Air Quality Monitoring & Alert System](https://github.com/smihc0671/air-quality-monitoring-alert-system) | AQI analysis with automated alerts | C#, ASP.NET MVC, SQL Server |
+
+### 🎥 MultiCam Studio
+
+A Qt desktop application that shows and records **four V4L2 cameras at once** as a single panoramic live view. Built for an NVIDIA Jetson Orin NX.
+
+- Device, pixel format, resolution and rotation settings for each camera
+- Raw frame decoding with OpenCV for UYVY, YUYV, NV16, Bayer, grayscale and RGB formats
+- Separate recordings per camera, one stitched panoramic recording, or both
+- Pause/resume, timed recording and a timestamp on every frame
+
+🔗 [View Repository](https://github.com/smihc0671/multicam-studio)
+
+### ⚡ MultiCameraShm
+
+A capture pipeline that normalizes **up to four cameras** to a common UYVY format and shares synchronized frame groups between processes through a **System V shared-memory ring buffer**.
+
+- One capture thread per camera; only the newest frame is kept, so latency does not accumulate
+- Timestamp spread measured in every frame group, with a warning when cameras drift apart
+- Automatic V4L2 mode selection, with direct copy when no conversion is needed
+- Separate Qt viewer, terminal reader and raw-frame monitor
+- Simulation mode for development without cameras
+
+🔗 [View Repository](https://github.com/smihc0671/multi-camera-shm)
+
 ### 🤖 Agent Control Center
 
-A Windows-first control platform for managing, monitoring, and interacting with AI coding agents through a centralized, security-focused interface.
+A Windows-first platform for managing, monitoring and interacting with AI coding agents through one security-focused interface.
 
-**Technologies:** TypeScript, Node.js, React, Fastify, SQLite, PowerShell, Win32 API, Vitest, GitHub Actions
+- Human approval for agent actions, with role-based and project-level authorization
+- Live activity over Server-Sent Events in a responsive Progressive Web App
+- Native Windows process ownership and lifecycle management through the Win32 API
+- Persistent state and controlled recovery
+- TypeScript monorepo with **1,200+ passing automated tests** in GitHub Actions
 
-- Centralized OpenCode agent session management
-- Real-time activity monitoring through Server-Sent Events (SSE)
-- Responsive Progressive Web Application (PWA)
-- Human-in-the-loop approval and authorization workflows
-- Native Windows process ownership and lifecycle management
-- Persistent execution state and controlled recovery mechanisms
-- Role-based access control and project-level authorization
-- Monorepo architecture with modular, independently testable components
-- **820 passing automated tests on GitHub Actions**
-- Security-focused development and independent secret scanning
-
-**Status:** Active development — production deployment and real-device acceptance remain in progress.
-
-🔗 [View Repository](https://github.com/smihc0671/agent-control-center) · [CI Workflow](https://github.com/smihc0671/agent-control-center/actions)
-
----
+**Status:** In active development. The source code is private.
 
 ### 🚗 Auto Service Appointment System
 
-A real-world automotive service appointment and workshop management platform developed for **Saygılı Ford**.
+An online appointment and workshop management platform developed for **Saygılı Ford**, an automotive repair and maintenance workshop.
 
-**Technologies:** React, Vite, JavaScript, Firebase, Firestore, Playwright
-
-- Dynamic appointment scheduling
-- Workshop capacity and lift management
-- Vehicle-model-specific service planning
-- Firebase Authentication and Firestore Security Rules
-- Administrative management panel
-- Automated end-to-end testing
+- Available times calculated from vehicle model, service duration, working hours and workshop capacity
+- Booking without a customer account
+- Protected admin panel for appointments, services and workshop settings
+- Firestore Security Rules that separate customer and administrator access
+- End-to-end and security tests with Playwright
 
 🔗 [View Repository](https://github.com/smihc0671/auto-service-appointment-system)
 
----
-
 ### 🌍 Air Quality Monitoring & Alert System
 
-A database-driven web application for global air quality monitoring, AQI analysis, and automated alerts.
+A database-driven web application for exploring global air quality data. Team project for the Database Systems course at TED University.
 
-**Technologies:** C#, ASP.NET MVC, SQL Server, Entity Framework, LINQ
-
-- AQI monitoring and classification
-- Automated air-quality alerts
-- Role-based user and administrator access
-- Administrative CRUD operations
-- Relational database design and normalization up to 3NF
-- SQL triggers and data-integrity constraints
+- AQI classification and automatic alerts for hazardous conditions
+- Relational design normalized to 3NF, with SQL triggers and integrity constraints
+- Separate user and administrator roles
+- Dashboard, search, filtering, sorting and pagination
 
 🔗 [View Repository](https://github.com/smihc0671/air-quality-monitoring-alert-system)
 
@@ -67,32 +80,20 @@ A database-driven web application for global air quality monitoring, AQI analysi
 
 | Area | Technologies & Concepts |
 |---|---|
-| Programming Languages | TypeScript, JavaScript, C++, C#, Python, SQL, PowerShell |
-| Frontend Development | React, Vite, HTML, CSS, Progressive Web Apps |
-| Backend Development | Node.js, Fastify, ASP.NET MVC, REST APIs, Server-Sent Events |
-| Embedded Systems | NVIDIA Jetson, Embedded Linux, Qt |
-| Computer Vision | OpenCV, GStreamer, Real-Time Video, Multi-Camera Systems |
-| Systems Programming | Win32 API, Windows Process Management, Native Interoperability |
-| Databases | SQLite, SQL Server, PostgreSQL, Firestore, Entity Framework |
-| Cloud & DevOps | Firebase, Docker, Kubernetes, Git, GitHub, GitHub Actions |
-| Software Testing | Vitest, Playwright, Testing Library, Integration Testing, E2E Testing |
-| Software Security | Authentication, Authorization, RBAC, ACLs, Secret Scanning |
-
-## ⚙️ Engineering Interests
-
-- AI agent orchestration and automation
-- Software architecture and system design
-- Backend engineering and distributed systems
-- Embedded systems and hardware–software integration
-- Computer vision and real-time data processing
-- Secure software development
-- Software testing, reliability, and continuous integration
+| Languages | C, C++, C#, TypeScript, JavaScript, Python, SQL, PowerShell |
+| Embedded & Systems | NVIDIA Jetson, Embedded Linux, V4L2, Shared Memory (IPC), Multithreading, Win32 API |
+| Computer Vision & Video | OpenCV, GStreamer, Multi-Camera Systems, Real-Time Video |
+| Desktop | Qt 5, CMake |
+| Frontend | React, Vite, HTML, CSS, Progressive Web Apps |
+| Backend | Node.js, Fastify, ASP.NET MVC, REST APIs, Server-Sent Events |
+| Databases | SQL Server, PostgreSQL, SQLite, Firestore, Entity Framework |
+| Cloud & DevOps | Firebase, Docker, Kubernetes, Git, GitHub Actions |
+| Testing | Vitest, Playwright, Testing Library, Integration and E2E Testing |
+| Security | Authentication, RBAC, ACLs, Firestore Security Rules, Secret Scanning |
 
 ## 🎓 Education
 
-**TED University**
-
-B.Sc. in Computer Engineering
+**TED University**, B.Sc. in Computer Engineering
 
 ## 📫 Connect with Me
 
