@@ -41,7 +41,7 @@ A capture pipeline that normalizes **up to four cameras** to a common UYVY forma
 
 🔗 [View Repository](https://github.com/smihc0671/multi-camera-shm)
 
-### 🤖 Agent Control Center
+### 🤖 OffRun AI
 
 A Windows-first platform for managing, monitoring and interacting with AI coding agents through one security-focused interface.
 
