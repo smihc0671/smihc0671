@@ -99,3 +99,4 @@ A database-driven web application for exploring global air quality data. Team pr
 
 - LinkedIn: [Semih Can Kasar](https://www.linkedin.com/in/semih-can-kasar-1a07722a1/)
 - GitHub: [@smihc0671](https://github.com/smihc0671)
+- Gmail: s3mihcan71@gmail.com
