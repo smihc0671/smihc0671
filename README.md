@@ -14,7 +14,7 @@ Most of my work falls into three areas:
 |---|---|---|
 | 🎥 [MultiCam Studio](https://github.com/smihc0671/multicam-studio) | Four-camera panoramic viewer and recorder | C++17, Qt 5, OpenCV, V4L2 |
 | ⚡ [MultiCameraShm](https://github.com/smihc0671/multi-camera-shm) | Low-latency camera pipeline over shared memory | C/C++, System V IPC, V4L2, Qt 5 |
-| 🤖 Agent Control Center *(private)* | Control platform for AI coding agents on Windows | TypeScript, Fastify, React, SQLite |
+| 🤖 OffRun AI *(private)* | Control platform for AI coding agents on Windows | TypeScript, Fastify, React, SQLite |
 | 🚗 [Auto Service Appointment System](https://github.com/smihc0671/auto-service-appointment-system) | Booking and workshop management for a real business | React, Firebase, Playwright |
 | 🌍 [Air Quality Monitoring & Alert System](https://github.com/smihc0671/air-quality-monitoring-alert-system) | AQI analysis with automated alerts | C#, ASP.NET MVC, SQL Server |
 
